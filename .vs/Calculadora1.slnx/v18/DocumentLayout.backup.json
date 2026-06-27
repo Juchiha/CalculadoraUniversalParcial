@@ -1,14 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\jose.giron\\Downloads\\Calculadora1\\",
+  "WorkspaceRootPath": "C:\\Users\\jose.giron\\Downloads\\parcial\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9DFA4528-C41B-4DA5-AE5A-C0A304FC3040}|Calculadora1\\Calculadora1.csproj|c:\\users\\jose.giron\\downloads\\calculadora1\\calculadora1\\calculadora.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9DFA4528-C41B-4DA5-AE5A-C0A304FC3040}|Calculadora1\\Calculadora1.csproj|c:\\users\\jose.giron\\downloads\\parcial\\calculadora1\\calculadora.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9DFA4528-C41B-4DA5-AE5A-C0A304FC3040}|Calculadora1\\Calculadora1.csproj|solutionrelative:calculadora1\\calculadora.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DFA4528-C41B-4DA5-AE5A-C0A304FC3040}|Calculadora1\\Calculadora1.csproj|c:\\users\\jose.giron\\downloads\\parcial\\calculadora1\\calculadora.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9DFA4528-C41B-4DA5-AE5A-C0A304FC3040}|Calculadora1\\Calculadora1.csproj|solutionrelative:calculadora1\\calculadora.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9DFA4528-C41B-4DA5-AE5A-C0A304FC3040}|Calculadora1\\Calculadora1.csproj|C:\\Users\\jose.giron\\Downloads\\Calculadora1\\calculadora1\\calculadora.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{9DFA4528-C41B-4DA5-AE5A-C0A304FC3040}|Calculadora1\\Calculadora1.csproj|solutionrelative:calculadora1\\calculadora.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{9DFA4528-C41B-4DA5-AE5A-C0A304FC3040}|Calculadora1\\Calculadora1.csproj|c:\\users\\jose.giron\\downloads\\parcial\\calculadora1\\services\\conversionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DFA4528-C41B-4DA5-AE5A-C0A304FC3040}|Calculadora1\\Calculadora1.csproj|solutionrelative:calculadora1\\services\\conversionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,28 +22,41 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Calculadora.aspx.cs",
-              "DocumentMoniker": "C:\\Users\\jose.giron\\Downloads\\Calculadora1\\Calculadora1\\Calculadora.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jose.giron\\Downloads\\parcial\\Calculadora1\\Calculadora.aspx.cs",
               "RelativeDocumentMoniker": "Calculadora1\\Calculadora.aspx.cs",
-              "ToolTip": "C:\\Users\\jose.giron\\Downloads\\Calculadora1\\Calculadora1\\Calculadora.aspx.cs",
+              "ToolTip": "C:\\Users\\jose.giron\\Downloads\\parcial\\Calculadora1\\Calculadora.aspx.cs",
               "RelativeToolTip": "Calculadora1\\Calculadora.aspx.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAuwEEAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAtwB8AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T23:55:40.476Z",
+              "WhenOpened": "2026-06-27T18:25:28.723Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "ConversionService.cs",
+              "DocumentMoniker": "C:\\Users\\jose.giron\\Downloads\\parcial\\Calculadora1\\Services\\ConversionService.cs",
+              "RelativeDocumentMoniker": "Calculadora1\\Services\\ConversionService.cs",
+              "ToolTip": "C:\\Users\\jose.giron\\Downloads\\parcial\\Calculadora1\\Services\\ConversionService.cs",
+              "RelativeToolTip": "Calculadora1\\Services\\ConversionService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T17:55:48.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Calculadora.aspx",
-              "DocumentMoniker": "C:\\Users\\jose.giron\\Downloads\\Calculadora1\\Calculadora1\\Calculadora.aspx",
+              "DocumentMoniker": "C:\\Users\\jose.giron\\Downloads\\parcial\\Calculadora1\\Calculadora.aspx",
               "RelativeDocumentMoniker": "Calculadora1\\Calculadora.aspx",
-              "ToolTip": "C:\\Users\\jose.giron\\Downloads\\Calculadora1\\Calculadora1\\Calculadora.aspx",
+              "ToolTip": "C:\\Users\\jose.giron\\Downloads\\parcial\\Calculadora1\\Calculadora.aspx",
               "RelativeToolTip": "Calculadora1\\Calculadora.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
